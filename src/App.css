@@ -1,38 +1,152 @@
-.App {
-  text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container {
+    width: 1600px;
+    height: 2200px;
+    margin: 0 auto;
+    margin-top: 60px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+nav img {
+    max-width: 150px;
 }
 
-.App-link {
-  color: #61dafb;
+nav button {
+    width: 300px;
+    height: 80px;
+    border-radius: 10px;
+    border: 2px solid rgb(34, 45, 64);
+    color: rgb(34, 45, 64);
+    font-weight: bolder;
+    font-size: 22px;
+    background-color: white;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 60px;
+    position: relative;
+    /* Headerga relative positioning qo'shildi */
+}
+
+header .ong {
+    width: 900px;
+    margin-top: 150px;
+    height: 530px;
+    margin-left: -40px;
+    z-index: 2;
+    position: relative;
+    /* Ong blokiga relative positioning */
+}
+
+header .ong h1 {
+    font-size: 8rem;
+    line-height: .9;
+    color: rgb(34, 45, 64);
+    font-weight: 100;
+    margin-bottom: 40px;
+    z-index: 2;
+    /* H1 yuqori qatlamda */
+}
+
+header .ong h1 span {
+    color: rgb(34, 45, 64);
+    font-weight: 900;
+}
+
+header .ong p {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    color: rgb(100, 100, 100);
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+header .ong button {
+    width: 300px;
+    height: 80px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    font-size: 22px;
+    background-color: rgb(34, 45, 64);
+}
+
+header .chap {
+    position: relative;
+}
+
+header .chap img {
+    position: absolute;
+    width: 500px;
+    margin-left: -565px;
+    border-radius: 20px;
+    z-index: 1;
+    /* Rasm pastda bo'lishi kerak */
+}
+
+.chapich h1 {
+    color: rgb(34, 45, 64);
+    font-size: 75px;
+}
+
+
+.chapich p {
+    color: rgb(34, 45, 64);
+    margin-bottom: 70px;
+    font-size: 20px;
+    color: gray;
+    font-weight: bold;
+    margin-right: 130px;
+}
+
+.chapich {
+    margin-top: 140px;
+}
+
+.katta img{
+    margin-top: 300px;
+}
+
+footer {
+    margin-top: 35px;
+    display: flex; /* Flexbox'ni faollashtirish */
+    justify-content: space-between; /* Elementlar orasidagi bo'shliqni teng qilib taqsimlash */
+    align-items: center; /* Vertikal markazlash (optional) */
+    padding: 20px 60px; 
+}
+
+footer img {
+    margin-left: -70px; 
+}
+
+footer a {
+    font-size: 24px;    
+    margin: 0 15px; 
+    color: rgb(34, 45, 64); 
+}
+
+footer a:hover {
+    color: #0077b5; 
+}
+
+footer p {
+    font-size: 25px;
+    color: gray;
+    font-weight: bold;
 }
